@@ -1,0 +1,4 @@
+hw_dataset/*
+*/.codex
+*.pt
+**/__pycache__/
